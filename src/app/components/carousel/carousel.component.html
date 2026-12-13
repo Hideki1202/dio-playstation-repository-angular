@@ -1,0 +1,9 @@
+<section class="carousel">
+  <button class="arrow left" (click)="prev()" aria-label="Anterior">&#10094;</button>
+  <div class="track">
+    @for (game of visibleGames(); track game.title) {
+      <app-game-card [game]="game" />
+    }
+  </div>
+  <button class="arrow right" (click)="next()" aria-label="Próximo">&#10095;</button>
+</section>

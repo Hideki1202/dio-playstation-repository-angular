@@ -1,0 +1,15 @@
+<header class="navbar">
+  <div class="brand">
+    <svg class="ps-icon" viewBox="0 0 24 24" aria-hidden="true">
+      <path fill="#1e6fd9" d="M3 4h18v16H3z"/>
+      <path fill="#fff" d="M7 7h4v10H7zM13 7h4v10h-4z"/>
+    </svg>
+    <span class="brand-text">PlayStation<span class="store">Store</span></span>
+  </div>
+  <nav>
+    @for (link of links; track link.label) {
+      <a [href]="link.url" target="_blank" rel="noopener">{{ link.label }}</a>
+    }
+  </nav>
+  <span class="spacer"></span>
+</header>
