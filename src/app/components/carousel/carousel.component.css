@@ -1,0 +1,7 @@
+.carousel { position: relative; display: flex; justify-content: center; align-items: flex-start; padding: 16px 40px 40px; }
+.track { display: flex; gap: 4vw; }
+.arrow { position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 64px; border: none; background: rgba(12, 22, 60, 0.92); color: #fff; font-size: 22px; cursor: pointer; z-index: 2; }
+.arrow:hover { background: #1b2f8a; }
+.left { left: 0; }
+.right { right: 0; }
+@media (max-width: 1000px) { .track { flex-wrap: wrap; justify-content: center; } }
